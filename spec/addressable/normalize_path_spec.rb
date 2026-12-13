@@ -71,7 +71,7 @@ module NormalizePathSpec
   module RFC3986
     def self.remove_dot_segments(input)
       input = input.dup
-      output = +""
+      output = "".dup
       until input.empty?
         if input.start_with?("../")
           input = input[3..-1]
