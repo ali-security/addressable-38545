@@ -92,7 +92,6 @@ jobs:
           - jruby-9.2
           - jruby-9.3
           - jruby-9.4
-          - truffleruby-22.1
           - truffleruby-22.2
           - truffleruby-22.3
         os:
@@ -103,13 +102,11 @@ jobs:
         exclude:
           - { os: ubuntu-24.04, ruby: jruby-9.1 }
           - { os: ubuntu-24.04, ruby: jruby-9.2 }
-          - { os: ubuntu-24.04, ruby: truffleruby-22.1 }
           - { os: ubuntu-24.04, ruby: truffleruby-22.2 }
           - { os: ubuntu-24.04, ruby: truffleruby-22.3 }
         include:
           - { os: ubuntu-22.04, ruby: jruby-9.1, gemfile: Gemfile }
           - { os: ubuntu-22.04, ruby: jruby-9.2, gemfile: Gemfile }
-          - { os: ubuntu-22.04, ruby: truffleruby-22.1, gemfile: Gemfile }
           - { os: ubuntu-22.04, ruby: truffleruby-22.2, gemfile: Gemfile }
           - { os: ubuntu-22.04, ruby: truffleruby-22.3, gemfile: Gemfile }
           - { os: ubuntu-24.04, ruby: 2.7, gemfile: gemfiles/public_suffix_2.rb }
